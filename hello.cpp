@@ -12,6 +12,7 @@ int main () {
 
   MyClass a(5);
 
+  // new lines
 
   cout << a.getX() << endl;
 

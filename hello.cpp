@@ -3,11 +3,13 @@
 
 
 using namespace std;
-
-
 // change 7.1
 int main () {
   cout << "Hello World" << endl;
   MyClass a(5);
+
+
   cout << a.getX() << endl;
+
+  // merge conflict resolution
 }

@@ -8,6 +8,7 @@ int main () {
   cout << "Hello World" << endl;
   MyClass a(5);
 
+  // new lines
 
   cout << a.getX() << endl;
 
